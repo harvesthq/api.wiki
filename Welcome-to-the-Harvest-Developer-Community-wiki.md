@@ -45,4 +45,9 @@ Requirements: Java
 [Harvest](http://drupal.org/project/harvest), by [Rob Phillips](http://drupal.org/user/459772). A Drupal module that allows you to create and display customized reports from your Harvest data.
 Requirements: Drupal
 
+[Reap](https://github.com/jakebasile/reap), by [Jake Basile]. A simple and clear command line interface and python library for Harvest. 
+Requirements: Python
+
+[
+
 We also have official integrations listed on our [Add-ons page](http://www.getharvest.com/add-ons).

@@ -45,9 +45,10 @@ Requirements: Java
 [Harvest](http://drupal.org/project/harvest), by [Rob Phillips](http://drupal.org/user/459772). A Drupal module that allows you to create and display customized reports from your Harvest data.
 Requirements: Drupal
 
-[Reap](https://github.com/jakebasile/reap), by [Jake Basile]. A simple and clear command line interface and python library for Harvest. 
+[Reap](https://github.com/jakebasile/reap), by [Jake Basile](https://github.com/jakebasile). A simple and clear command line interface and python library for Harvest. 
 Requirements: Python
 
-[
+[Check For Running Timer](http://www.thisux.com/2012/03/08/how-to-never-forget-to-enable-your-time-tracking-timer/), by [Matt Henderson](http://www.thisux.com/about/). Script to check if you have a running timer.
+Requirements: Mac OS, Keyboard Maestro
 
 We also have official integrations listed on our [Add-ons page](http://www.getharvest.com/add-ons).

@@ -24,3 +24,23 @@ Requirements: Apex
 [Nominal Accounting integration](http://www.nominal.com.au/), by Nominal Accounting. Integration of Harvest with Nominal Accounting, a Micro business management software.
 Requirements: Windows
 
+[Harvest4Clients](https://github.com/jkenters/Harvest4Clients), by [Jeroen Kenters](https://github.com/jkenters). A client area using your Harvest account.
+Requirements: PHP
+
+[Harvested](https://github.com/zmoazeni/harvested), by [Zach Moazeni](https://github.com/zmoazeni), who actually now works at Harvest. A Ruby Wrapper for the Harvest API.
+Requirements: Ruby
+
+[HCL](https://github.com/zenhob/hcl), by [Zack Hobson](https://github.com/zenhob). Command-line tool for manipulating Harvest timesheets.
+Requirements: Ruby
+
+[HaPi](http://labs.mdbitz.com/harvest-api/), by MDBitz – Project laboratory. PHP Wrapper Library for the Harvest API.
+Requirements: PHP
+
+[Harvest](https://github.com/lann/Harvest), by [Lann](https://github.com/lann). Python API for the Harvest API.
+Requirements: Python
+
+[Harvest Client](https://github.com/moffermann/harvest-client), by [Mauricio Offermann](https://github.com/moffermann). Harvest Time Tracker Console Client to provide a core wrapper written in Java.
+Requirements: Java
+
+[Harvest](http://drupal.org/project/harvest), by [Rob Phillips](http://drupal.org/user/459772). A Drupal module that allows you to create and display customized reports from your Harvest data.
+Requirements: Drupal

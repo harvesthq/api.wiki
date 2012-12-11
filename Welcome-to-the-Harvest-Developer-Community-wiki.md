@@ -51,7 +51,7 @@ Requirements: Python
 [Check For Running Timer](http://www.thisux.com/2012/03/08/how-to-never-forget-to-enable-your-time-tracking-timer/), by [Matt Henderson](http://www.thisux.com/about/). Script to check if you have a running timer.
 Requirements: Mac OS, Keyboard Maestro
 
-[Copy Harvest Timesheet](http://workingconcept.com/blog/script-copy-harvest-timesheet), by [Matt Stein](http://workingconcept.com/). A script to log you in to Harvest every day to duplicate the previous day’s Timesheet, making billable buckets available and ready to go.
+[Copy Harvest Timesheet](http://workingconcept.com/blog/script-copy-harvest-timesheet), by [Matt Stein](http://workingconcept.com/). A simple PHP script to duplicate the last timesheet via API. Run this from Alfred instead of logging in and clicking the “copy over all entries” link.
 Requirements: PHP, Alfred
 
 

@@ -73,5 +73,6 @@ _Requirements: Mac OS, Keyboard Maestro_
 A simple PHP script to duplicate the last timesheet via API. Run this from Alfred instead of logging in and clicking the “copy over all entries” link.  
 _Requirements: PHP, Alfred_
 
-
-We also have official integrations listed on our [Add-ons page](http://www.getharvest.com/add-ons).
+##### [OmniAuth Harvest](https://github.com/corewebdesign/omniauth-harvest), by [Core Web Design](http://wearecore.co.uk/).
+Harvest OAuth2 Strategy for OmniAuth 1.0.  
+_Requirements: Ruby_

@@ -4,7 +4,7 @@ Inspired? You can build your own [with our API](http://www.getharvest.com/api)!
 Already built something? Let us know so that we can share it with the community!
 
 ##### [Tick tock](https://github.com/parndt/ticktock), by [Philip Arndt](https://github.com/parndt).
-Connects to Harvest and finds out how many hours a user has logged for the current semi-monthly period. Alternatively, you can see how many hours the user has logged in the past year that remain uninvoiced.
+Connects to Harvest and finds out how many hours a user has logged for the current semi-monthly period. Alternatively, you can see how many hours the user has logged in the past year that remain uninvoiced.  
 _Requirements: Ruby_
 
 ##### [GitHub Time Tracking and Invoicing Integration](https://github.com/klokantech/github-time-tracking), by Klokan.

@@ -1,4 +1,7 @@
-You can build some cool things with the Harvest API. Just look at what other people have built. Inspired? You can build your own [with our API](http://www.getharvest.com/api)!
+People have built some very interesting things with the Harvest API. 
+
+Inspired? You can build your own [with our API](http://www.getharvest.com/api)!
+Already built something? Let us know so that we can share it with the community!
 
 ##### [Tick tock](https://github.com/parndt/ticktock), by [Philip Arndt](https://github.com/parndt).
 Connects to Harvest and finds out how many hours a user has logged for the current semi-monthly period. Alternatively, you can see how many hours the user has logged in the past year that remain uninvoiced.

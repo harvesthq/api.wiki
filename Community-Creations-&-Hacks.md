@@ -74,8 +74,12 @@ _Requirements: Mac OS, Keyboard Maestro_
 
 ##### [Copy Harvest Timesheet](http://workingconcept.com/blog/script-copy-harvest-timesheet), by [Matt Stein](http://workingconcept.com/).  
 A simple PHP script to duplicate the last timesheet via API. Run this from Alfred instead of logging in and clicking the “copy over all entries” link.  
-_Requirements: PHP, Alfred_
+_Requirements: PHP, Alfred_  
 
 ##### [OmniAuth Harvest](https://github.com/corewebdesign/omniauth-harvest), by [Core Web Design](http://wearecore.co.uk/).
 Harvest OAuth2 Strategy for OmniAuth 1.0.  
-_Requirements: Ruby_
+_Requirements: Ruby_  
+
+##### [Harvest Chrome Extension with Added Jira Support](), by [Newism](http://newism.com.au/).  
+Augments the extension originally created by Harvest to add limited Jira support for Rapid Boards and Issues.  
+_Requirements: Chrome_  

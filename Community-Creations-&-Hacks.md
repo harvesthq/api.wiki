@@ -80,6 +80,6 @@ _Requirements: PHP, Alfred_
 Harvest OAuth2 Strategy for OmniAuth 1.0.  
 _Requirements: Ruby_  
 
-##### [Harvest Chrome Extension with Added Jira Support](), by [Newism](http://newism.com.au/).  
+##### [Harvest Chrome Extension with Added Jira Support](https://github.com/newism/harvest-chrome-extension), by [Newism](http://newism.com.au/).  
 Augments the extension originally created by Harvest to add limited Jira support for Rapid Boards and Issues.  
 _Requirements: Chrome_  

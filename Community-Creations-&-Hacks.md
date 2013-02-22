@@ -83,3 +83,7 @@ _Requirements: Ruby_
 ##### [Harvest Chrome Extension with Added Jira Support](https://github.com/newism/harvest-chrome-extension), by [Newism](http://newism.com.au/).  
 Augments the extension originally created by Harvest to add limited Jira support for Rapid Boards and Issues.  
 _Requirements: Chrome_  
+
+##### [HarvestGoogleCalendar](https://github.com/jonathanbp/HarvestGoogleCalendar), by [Jonathan Bunde-Pedersen](https://github.com/jonathanbp).  
+This is a tool for harvesting information from Google Calendar into the Harvest time tracking system.  
+_Requirements: NodeJS, NPM_  

@@ -22,17 +22,17 @@ A very basic script that I have found useful is the following.  It adds menu ite
 
 ![Menu item](http://f.cl.ly/items/3i213g2q0U1k0l0S0o35/Screen%20Shot%202013-02-26%20at%201.25.58%20PM.png)
 
-  function onOpen() {
-    var sheet = SpreadsheetApp.getActiveSpreadsheet();
-    var entries = [{
-      name : "Refresh Invoices",
-      functionName : "harvest_invoice"
-    }];
-    entries.push({name: "Refresh Time", functionName: "harvest_time"});    
-    entries.push({name: "Refresh Master", functionName: "harvest_master"});    
-    entries.push({name: "Process Time", functionName: "process_time"});    
-    sheet.addMenu("Harvest Data", entries);
-  };
+    function onOpen() {
+      var sheet = SpreadsheetApp.getActiveSpreadsheet();
+      var entries = [{
+        name : "Refresh Invoices",
+        functionName : "harvest_invoice"
+      }];
+      entries.push({name: "Refresh Time", functionName: "harvest_time"});    
+      entries.push({name: "Refresh Master", functionName: "harvest_master"});    
+      entries.push({name: "Process Time", functionName: "process_time"});    
+      sheet.addMenu("Harvest Data", entries);
+    };
 
 ### Connecting to Harvest
 
@@ -40,23 +40,23 @@ I am using separate scripts to perform various actions because there is a timeou
 
 I have a common function that is executed at the beginning of any script that pulls data from Harvest.  It contains some basic parameters that will need to be passed.  The variable auth will be populated with an encrypted version of your username and password – you need to update them in the script example below. 
  
-  function common(){
-    var fields = {'last-invoice-kind':true,'client':true,'updated-at':true};	
-    var auth = Utilities.base64Encode("my@email.com:password");
+    function common(){
+      var fields = {'last-invoice-kind':true,'client':true,'updated-at':true};	
+      var auth = Utilities.base64Encode("my@email.com:password");
   
-    headers = {
-      "Content-Type": "application/xml",
-      "Accept": "application/xml",
-      "Authorization": auth
-      };
-    options = {
-      "method": "get",
-      "headers": headers
-      };
-    spreadsheet_doc = SpreadsheetApp.getActiveSpreadsheet(); 
+      headers = {
+        "Content-Type": "application/xml",
+        "Accept": "application/xml",
+        "Authorization": auth
+        };
+      options = {
+        "method": "get",
+        "headers": headers
+        };
+      spreadsheet_doc = SpreadsheetApp.getActiveSpreadsheet(); 
   
-    inv_range = "A2:J900";
-  }
+      inv_range = "A2:J900";
+    }
 
 Next is an example of a full script that connects to Harvest and places the data in an existing tab named “invoices” on the spreadsheet.  The range of relevant data in the spreadsheet was set above in the common script.  A separate script named refresh_clients() is taking a similar action to refresh a tab of client information and also populating an internal array of data.  
 

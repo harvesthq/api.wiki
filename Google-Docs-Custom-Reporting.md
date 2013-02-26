@@ -122,103 +122,102 @@ I encountered some instances where Google scripts weren’t able to decipher hyp
 
 As mentioned earlier, we process much of our accounting logic separate from the Harvest extracts.  This is an incomplete script as the full script is quite lengthy, but it might be helpful to see the basic looping concept and subsequent write-back performed on the data within the Google Spreadsheet.  
 
-  function process_time(){
+    function process_time(){
 
-    common();
+      common();
     
-    var proju_sheet = spreadsheet_doc.getSheetByName("projcons");
-    var proju_array = proju_sheet.setActiveSelection(proju_range).getValues();
+      var proju_sheet = spreadsheet_doc.getSheetByName("projcons");
+      var proju_array = proju_sheet.setActiveSelection(proju_range).getValues();
   
-    var time_sheet =  spreadsheet_doc.getSheetByName("time");
-    var time_array = time_sheet.setActiveSelection(time_range).getValues();
+      var time_sheet =  spreadsheet_doc.getSheetByName("time");
+      var time_array = time_sheet.setActiveSelection(time_range).getValues();
 
-  //Time records  
-    for( var i_time = 0; i_time < time_entries; i_time++ )
-    {
-  //  Be done    
-      if (time_array[i_time][0] == " ")
+    //Time records  
+      for( var i_time = 0; i_time < time_entries; i_time++ )
       {
-        i_time = time_entries;
-      }
-      else
-      {
-    
-  //    Find project/consultant for rate    
-        for( var i_proju = 0; i_proju < proju_entries; i_proju++ )
+    //  Be done    
+        if (time_array[i_time][0] == " ")
         {
-          if ( proju_array[i_proju][1] == time_array[i_time][4] &&
-               proju_array[i_proju][2] == time_array[i_time][3] )
+          i_time = time_entries;
+        }
+        else
+        {
+    
+    //    Find project/consultant for rate    
+          for( var i_proju = 0; i_proju < proju_entries; i_proju++ )
           {
-            time_array[i_time][8] = proju_array[i_proju][3] * time_array[i_time][1];
-            time_array[i_time][9] = proju_array[i_proju][4];
-            time_array[i_time][10] = proju_array[i_proju][5];
-            time_array[i_time][11] = proju_array[i_proju][6];        
-            i_proju = proju_entries;
+            if ( proju_array[i_proju][1] == time_array[i_time][4] &&
+                 proju_array[i_proju][2] == time_array[i_time][3] )
+            {
+              time_array[i_time][8] = proju_array[i_proju][3] * time_array[i_time][1];
+              time_array[i_time][9] = proju_array[i_proju][4];
+              time_array[i_time][10] = proju_array[i_proju][5];
+              time_array[i_time][11] = proju_array[i_proju][6];        
+              i_proju = proju_entries;
+            }
           }
         }
       }
-    }
-    time_sheet.setActiveSelection(time_range).setValues(time_array);   
-  };
-
+      time_sheet.setActiveSelection(time_range).setValues(time_array);   
+    };
 
 ### Presenting Data in a Google Site
 
 We use a Google Site to present user-specific reporting.  Again this does not interact with Harvest, but script code presented earlier could be used to do so.  Here is a simple example that pulls data from the underlying Google Spreadsheet and presents results to the user.  This script is then inserted into a page on a Google Site.
 
-  function doGet(e) {
+    function doGet(e) {
   
-    var app = UiApp.createApplication();  
-    var vPanel = app.createVerticalPanel();
-    vPanel.setWidth("810");
-    vPanel.setStyleAttribute("padding","20px");
-    vPanel.setStyleAttribute("fontSize", "12pt");
-    vPanel.setStyleAttribute("textAlign", "right");
-    vPanel.setId("panel");
+      var app = UiApp.createApplication();  
+      var vPanel = app.createVerticalPanel();
+      vPanel.setWidth("810");
+      vPanel.setStyleAttribute("padding","20px");
+      vPanel.setStyleAttribute("fontSize", "12pt");
+      vPanel.setStyleAttribute("textAlign", "right");
+      vPanel.setId("panel");
   
-    var vtable_pl = app.createFlexTable();
-    vtable_pl.setStyleAttribute("textAlign", "right");
-    pmt_range = "A2:D1000";
+      var vtable_pl = app.createFlexTable();
+      vtable_pl.setStyleAttribute("textAlign", "right");
+      pmt_range = "A2:D1000";
   
-    var spreadsheet_doc = SpreadsheetApp.openById("GET FROM URL IN GOOGLE DOC");
-    var payments_sheet = spreadsheet_doc.getSheetByName("payments");
-    var pmt_array = payments_sheet.setActiveSelection(pmt_range).getValues();
-    var pmt_entries = pmt_array.length;
+      var spreadsheet_doc = SpreadsheetApp.openById("GET FROM URL IN GOOGLE DOC");
+      var payments_sheet = spreadsheet_doc.getSheetByName("payments");
+      var pmt_array = payments_sheet.setActiveSelection(pmt_range).getValues();
+      var pmt_entries = pmt_array.length;
 
-    var i_row = 1;
-    for (var i_pmt = 0; i_pmt < pmt_entries; i_pmt++)
-    {
-      if ( pmt_array[i_pmt][1] == " " )
+      var i_row = 1;
+      for (var i_pmt = 0; i_pmt < pmt_entries; i_pmt++)
       {
-        i_pmt = pmt_entries;
-      }
-      else if ( pmt_array[i_pmt][1] == Session.getUser().getEmail() )
-      {
-        vtable_pl.setText(i_row, 1, Utilities.formatDate(pmt_array[i_pmt][0], "CST", "MM/dd/yyyy"));
+        if ( pmt_array[i_pmt][1] == " " )
+        {
+          i_pmt = pmt_entries;
+        }
+        else if ( pmt_array[i_pmt][1] == Session.getUser().getEmail() )
+        {
+          vtable_pl.setText(i_row, 1, Utilities.formatDate(pmt_array[i_pmt][0], "CST", "MM/dd/yyyy"));
            
-            var num = Number(pmt_array[i_pmt][2]);          
-            var str = num.toFixed(2).toString(); 
-            var len = str.length;
-            if ( len > 7 || ( len > 6 && str.substring(0,1) != "-" ) )
-            {
-              var len_a = len - 6;
-              vtable_pl.setText(i_row, 2, str.substring(0,len_a)+","+str.substring(len_a,9));
-            }
-            else
-            {
-              vtable_pl.setText(i_row, 2, str);            
-            }
+              var num = Number(pmt_array[i_pmt][2]);          
+              var str = num.toFixed(2).toString(); 
+              var len = str.length;
+              if ( len > 7 || ( len > 6 && str.substring(0,1) != "-" ) )
+              {
+                var len_a = len - 6;
+                vtable_pl.setText(i_row, 2, str.substring(0,len_a)+","+str.substring(len_a,9));
+              }
+              else
+              {
+                vtable_pl.setText(i_row, 2, str);            
+              }
 
-  //      vtable_pl.setText(i_row, 2, pmt_array[i_pmt][2]);      
-        i_row++;
-     }
-    }
+    //      vtable_pl.setText(i_row, 2, pmt_array[i_pmt][2]);      
+          i_row++;
+       }
+      }
 
 
-    vPanel.add(vtable_pl);
+      vPanel.add(vtable_pl);
   
-    app.add(vPanel);   
+      app.add(vPanel);   
   
-    return app;
+      return app;
   
-  };
+    };

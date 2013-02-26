@@ -10,7 +10,7 @@ Google hosts our email.  We used the Google Apps integration with Harvest to gen
 
 Data from Harvest is pulled to a Google Docs Spreadsheet on a schedule or as needed.  Only administrators can view the Google Docs Spreadsheet.  Individual users access a Google Site that displays only their relevant information.  For performance reasons this information is only pulled from the Google Docs, although it would technically be possible to pull from Harvest.
 
-
+![High Level](http://f.cl.ly/items/3M2U360p0r0B202o351h/Screen%20Shot%202013-02-26%20at%201.23.01%20PM.png)
 
 ## Data Extracts from Harvest to Google Spreadsheet
 

@@ -20,9 +20,8 @@ To create or edit a Google Doc script, choose the following menu from within you
 
 A very basic script that I have found useful is the following.  It adds menu items to the spreadsheet so administrative users can refresh data from Harvest on demand.
 
-  //**********************************************************************
-  //   Add menu items
-  //**********************************************************************
+![Menu item](http://f.cl.ly/items/3i213g2q0U1k0l0S0o35/Screen%20Shot%202013-02-26%20at%201.25.58%20PM.png)
+
   function onOpen() {
     var sheet = SpreadsheetApp.getActiveSpreadsheet();
     var entries = [{
@@ -40,10 +39,7 @@ A very basic script that I have found useful is the following.  It adds menu ite
 I am using separate scripts to perform various actions because there is a timeout limit to each script.  Scripts can also be scheduled in the script editor.
 
 I have a common function that is executed at the beginning of any script that pulls data from Harvest.  It contains some basic parameters that will need to be passed.  The variable auth will be populated with an encrypted version of your username and password – you need to update them in the script example below. 
-
-  //************************************************************************  
-  //   Global common code
-  //************************************************************************    
+ 
   function common(){
     var fields = {'last-invoice-kind':true,'client':true,'updated-at':true};	
     var auth = Utilities.base64Encode("my@email.com:password");
@@ -67,10 +63,6 @@ Next is an example of a full script that connects to Harvest and places the data
 With this particular interface to Harvest, it is necessary to call the URL multiple times as each call is limited to 50 returned records.  For other interfaces, we loop at our list of consultants or projects in order to pass correct parameters.  Full API Documentation is available at http://www.getharvest.com/api.  Each API call returns an XML document, which is then converted into an object for processing in the script.
 
 We aren’t using all fields returned by the API in our spreadsheet, so this code is specifically moving fields by name into specific columns of the array that is subsequently written into the spreadsheet.  This script loops at the related client information to find the client’s name based upon their ID.  I have tried to limit this type of logic within our data retrieval functions, but there are a few small examples where it made sense to include the overhead to get more useful data immediately.
-
-  //************************************************************************  
-  //   Refresh invoice data
-  //************************************************************************    
 
   function harvest_invoice(){
   

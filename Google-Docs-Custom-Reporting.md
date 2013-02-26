@@ -64,58 +64,58 @@ With this particular interface to Harvest, it is necessary to call the URL multi
 
 We aren’t using all fields returned by the API in our spreadsheet, so this code is specifically moving fields by name into specific columns of the array that is subsequently written into the spreadsheet.  This script loops at the related client information to find the client’s name based upon their ID.  I have tried to limit this type of logic within our data retrieval functions, but there are a few small examples where it made sense to include the overhead to get more useful data immediately.
 
-  function harvest_invoice(){
+    function harvest_invoice(){
   
-    common();
-    refresh_clients();
+      common();
+      refresh_clients();
   
-    x = 0;
-    var invoice_sheet = spreadsheet_doc.getSheetByName("invoices");
-    spreadsheet_doc.setActiveSheet(invoice_sheet);
-    var inv_array = invoice_sheet.setActiveSelection(inv_range).clear().getValues();
-    var client_entries = client_array.length;
+      x = 0;
+      var invoice_sheet = spreadsheet_doc.getSheetByName("invoices");
+      spreadsheet_doc.setActiveSheet(invoice_sheet);
+      var inv_array = invoice_sheet.setActiveSelection(inv_range).clear().getValues();
+      var client_entries = client_array.length;
   
-    for (var i_page=1;i_page<=5;i_page++) { 
-      url = "https://mycompany.harvestapp.com/invoices?page="+i_page;
-      response = UrlFetchApp.fetch(url, options);
-      var invoices_doc = Xml.parse(response.getContentText(), true);
+      for (var i_page=1;i_page<=5;i_page++) { 
+        url = "https://mycompany.harvestapp.com/invoices?page="+i_page;
+        response = UrlFetchApp.fetch(url, options);
+        var invoices_doc = Xml.parse(response.getContentText(), true);
  
-      for (var i in invoices_doc.invoices.invoice) {
-        inv_array[x][0] = invoices_doc.invoices.invoice[i].id.getText();
-        inv_array[x][1] = invoices_doc.invoices.invoice[i].number.getText();
-        inv_array[x][2] = invoices_doc.invoices.invoice[i].amount.getText(); 
+        for (var i in invoices_doc.invoices.invoice) {
+          inv_array[x][0] = invoices_doc.invoices.invoice[i].id.getText();
+          inv_array[x][1] = invoices_doc.invoices.invoice[i].number.getText();
+          inv_array[x][2] = invoices_doc.invoices.invoice[i].amount.getText(); 
 
-        for (var i_client = 0; i_client < client_entries; i_client++)
-        {
-          if (client_array[i_client][0] == 
-              invoices_doc.invoices.invoice[i].getElement("client-id").getText()) 
-          {  
-            inv_array[x][9] = client_array[i_client][1];                    
-          }
-        }  
+          for (var i_client = 0; i_client < client_entries; i_client++)
+            {
+            if (client_array[i_client][0] == 
+                invoices_doc.invoices.invoice[i].getElement("client-id").getText()) 
+            {  
+              inv_array[x][9] = client_array[i_client][1];                    
+            }
+          }  
       
-      inv_array[x][3] = invoices_doc.invoices.invoice[i].getElement("client-id").getText();
-      inv_array[x][4] = invoices_doc.invoices.invoice[i].state.getText();    
-      inv_array[x][5] = invoices_doc.invoices.invoice[i].getElement("issued-at").getText();
-      inv_array[x][6] = invoices_doc.invoices.invoice[i].getElement("due-at").getText();
-      inv_array[x][7] = invoices_doc.invoices.invoice[i].getElement("period-start").getText();
-      inv_array[x][8] = invoices_doc.invoices.invoice[i].getElement("period-end").getText();
+        inv_array[x][3] = invoices_doc.invoices.invoice[i].getElement("client-id").getText();
+        inv_array[x][4] = invoices_doc.invoices.invoice[i].state.getText();    
+        inv_array[x][5] = invoices_doc.invoices.invoice[i].getElement("issued-at").getText();
+        inv_array[x][6] = invoices_doc.invoices.invoice[i].getElement("due-at").getText();
+        inv_array[x][7] = invoices_doc.invoices.invoice[i].getElement("period-start").getText();
+        inv_array[x][8] = invoices_doc.invoices.invoice[i].getElement("period-end").getText();
     
-      i++;
-      x++;
+        i++;
+        x++;
+        }
       }
-    }
   
-    invoice_sheet.setActiveSelection(inv_range).setValues(inv_array);
-    invoice_sheet.sort(1);
+      invoice_sheet.setActiveSelection(inv_range).setValues(inv_array);
+      invoice_sheet.sort(1);
   
-  };
+    };
 
 I encountered some instances where Google scripts weren’t able to decipher hyphenated collection names from within the XML document.  I found it easiest to just replace the hyphenated name with a non-hyphenated name within the string prior to converting the string into an object.
 
-      var stringer = response.getContentText();
-      var newstringer2 = stringer.replace(/user-assignment/g,"combo");
-      var proju_doc = Xml.parse(newstringer2, true);    
+        var stringer = response.getContentText();
+        var newstringer2 = stringer.replace(/user-assignment/g,"combo");
+        var proju_doc = Xml.parse(newstringer2, true);    
 
 
 ### Post-Processing Harvest Data

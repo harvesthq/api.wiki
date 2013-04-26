@@ -87,3 +87,7 @@ _Requirements: Chrome_
 ##### [Harvest Google Calendar](https://github.com/jonathanbp/HarvestGoogleCalendar), by [Jonathan Bunde-Pedersen](https://github.com/jonathanbp).  
 This is a tool for harvesting information from Google Calendar into the Harvest time tracking system.  
 _Requirements: NodeJS, NPM_  
+
+##### [Custom Reports, emailed to you](http://loudonco.com/blog/business-intelligence-quick-n-dirty-harvest-report-emails), by [Tim Loudon](http://twitter.com/tloud).  
+Grab select up-to-date project data (from both /people and /projects), summarize the information, and send out an email. Store our projects and users in local YAML files.  
+_Requirements: Ruby_  

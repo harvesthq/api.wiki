@@ -5,11 +5,11 @@ Already built something? Let us know so that we can share it with the community!
 
 ##### [Tick tock](https://github.com/parndt/ticktock), by [Philip Arndt](https://github.com/parndt).
 Connects to Harvest and finds out how many hours a user has logged for the current semi-monthly period. Alternatively, you can see how many hours the user has logged in the past year that remain uninvoiced.  
-_Requirements: ![Ruby](http://industryclients.com/img/51dc22aae4b0e89eb244a764.png)
+_Requirements: ![Ruby](http://www.industryclients.com/img/51dc22aae4b0e89eb244a764.png)_
 
 ##### [GitHub Time Tracking and Invoicing Integration](https://github.com/klokantech/github-time-tracking), by Klokan.
 Add time tracking to the GitHub Issue Tracker with Harvest Platform.  
-_Requirements: ![Chrome](http://monosnap.com/image/68Zf4tlRGxElPlC2zm6EdLCnX.png)_
+_Requirements: ![Chrome](http://www.industryclients.com/img/51dc2703e4b0e89eb244a9cb.png)_
 
 ##### [getwheat Harvest API Library](http://sourceforge.net/projects/getwheat/), by Christopher Smith.  
 The getwheat Harvest Library is a Java library that makes interfacing with the Harvest Timetracking and Reporting APIs more enjoyable.  
@@ -42,11 +42,11 @@ _Requirements: ![PHP](http://monosnap.com/image/su5YuzlAxUi5vUsrztzo0MfRd.png)_
 ##### [Harvested](https://github.com/zmoazeni/harvested), by [Zach Moazeni](https://github.com/zmoazeni).  
 
 (Zach actually now works at Harvest!) A Ruby Wrapper for the Harvest API.  
-_Requirements: ![Ruby](http://monosnap.com/image/0JERD8SjJZbCKtwXSINRLURKm.png)_
+_Requirements: ![Ruby](http://www.industryclients.com/img/51dc22aae4b0e89eb244a764.png)_
 
 ##### [HCL](https://github.com/zenhob/hcl), by [Zack Hobson](https://github.com/zenhob).  
 Command-line tool for manipulating Harvest timesheets.  
-_Requirements: ![Ruby](http://monosnap.com/image/0JERD8SjJZbCKtwXSINRLURKm.png)_
+_Requirements: ![Ruby](http://www.industryclients.com/img/51dc22aae4b0e89eb244a764.png)_
 
 ##### [HaPi](http://labs.mdbitz.com/harvest-api/), by MDBitz – Project laboratory.  
 PHP Wrapper Library for the Harvest API.  
@@ -78,11 +78,11 @@ _Requirements: ![PHP](http://monosnap.com/image/su5YuzlAxUi5vUsrztzo0MfRd.png), 
 
 ##### [OmniAuth Harvest](https://github.com/corewebdesign/omniauth-harvest), by [Core Web Design](http://wearecore.co.uk/).
 Harvest OAuth2 Strategy for OmniAuth 1.0.  
-_Requirements: ![Ruby](http://monosnap.com/image/0JERD8SjJZbCKtwXSINRLURKm.png)_  
+_Requirements: ![Ruby](http://www.industryclients.com/img/51dc22aae4b0e89eb244a764.png)_  
 
 ##### [Harvest Chrome Extension with Added Jira Support](https://github.com/newism/harvest-chrome-extension), by [Newism](http://newism.com.au/).  
 Augments the extension originally created by Harvest to add limited Jira support for Rapid Boards and Issues.  
-_Requirements: ![Chrome](http://monosnap.com/image/68Zf4tlRGxElPlC2zm6EdLCnX.png)_  
+_Requirements: ![Chrome](http://www.industryclients.com/img/51dc2703e4b0e89eb244a9cb.png)_  
 
 ##### [Harvest Google Calendar](https://github.com/jonathanbp/HarvestGoogleCalendar), by [Jonathan Bunde-Pedersen](https://github.com/jonathanbp).  
 This is a tool for harvesting information from Google Calendar into the Harvest time tracking system.  
@@ -90,4 +90,4 @@ _Requirements: ![Node.js](http://monosnap.com/image/qRqijQhqXG0495huYt3jDomWB.pn
 
 ##### [Custom Reports, emailed to you](http://loudonco.com/blog/business-intelligence-quick-n-dirty-harvest-report-emails), by [Tim Loudon](http://twitter.com/tloud).  
 Grab select up-to-date project data (from both /people and /projects), summarize the information, and send out an email. Store our projects and users in local YAML files.  
-_Requirements: ![Ruby](http://monosnap.com/image/0JERD8SjJZbCKtwXSINRLURKm.png)_  
+_Requirements: ![Ruby](http://www.industryclients.com/img/51dc22aae4b0e89eb244a764.png)_  

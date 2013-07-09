@@ -13,31 +13,31 @@ _Requirements: ![Chrome](http://www.industryclients.com/img/51dc2703e4b0e89eb244
 
 ##### [getwheat Harvest API Library](http://sourceforge.net/projects/getwheat/), by Christopher Smith.  
 The getwheat Harvest Library is a Java library that makes interfacing with the Harvest Timetracking and Reporting APIs more enjoyable.  
-_Requirements: ![Java](http://monosnap.com/image/mS86wvymzZJDZSmIBMq3r9RBl.png)_
+_Requirements: ![Java](http://www.industryclients.com/img/51dc2597e4b0e89eb244a908.png)_
 
 ##### [Harvest Service for .Net](https://github.com/s1m0nj/Harvest-Service-for-.Net), by [Simon Jackson](https://github.com/s1m0nj).  
 A .Net wrapper for Harvest API.  
-_Requirements: ![C#](http://monosnap.com/image/GeGGscR9tO4A0QYMD2yygMBsX.png)_
+_Requirements: ![C#](http://www.industryclients.com/img/51dc27eee4b0e89eb244aa2e.png)_
 
 ##### [Dynamics NAV Connect](http://goprowe.se/), by GoProwe.  
 Integration with Microsoft Dynamics NAV for customers who use Harvest for time and invoicing and Dynamics NAV as backend for General Ledger and Accounts Receivables.  
-_Requirements: ![C and Objective C](http://monosnap.com/image/eDhskRjXsNdxaShV0L3Q7KJ6l.png), site in Swedish_
+_Requirements: ![C and Objective C](http://www.industryclients.com/img/51dc28abe4b0e89eb244aa8b.png), site in Swedish_
 
 ##### [Harvest API wrapper](https://github.com/gagarine/harvest/wiki), by [Simon Perdrisat](https://github.com/gagarine).  
 Harvest status bar for OSX.  
-_Requirements: ![C and Objective C](http://monosnap.com/image/eDhskRjXsNdxaShV0L3Q7KJ6l.png)_
+_Requirements: ![C and Objective C](http://www.industryclients.com/img/51dc28abe4b0e89eb244aa8b.png)_
 
 ##### [Harvest for Salesforce](https://github.com/joeferraro/Harvest-for-Salesforce), by [Joe Ferraro](https://github.com/joeferraro).  
 Native Salesforce.com integration with the Harvest API. Features Harvest Clients, Contacts, Projects, Tasks integration with Salesforce Accounts, Contact, Opportunities, Projects, and Users.  
-_Requirements: ![Apex](http://monosnap.com/image/NlEfUU2XNK1U4Abxug7ueSXLw.png)_
+_Requirements: ![Apex](http://www.industryclients.com/img/51dc2974e4b0e89eb244aaaf.png)_
 
 ##### [Nominal Accounting integration](http://www.nominal.com.au/), by Nominal Accounting.  
 Integration of Harvest with Nominal Accounting, a Micro business management software.  
-_Requirements: ![Windows](http://monosnap.com/image/22CeDK0PamXDjU7pop1ZJXWOW.png)_
+_Requirements: ![Windows](http://www.industryclients.com/img/51dc2a46e4b0e89eb244ab09.png)_
 
 ##### [Harvest4Clients](https://github.com/jkenters/Harvest4Clients), by [Jeroen Kenters](https://github.com/jkenters).  
 A client area using your Harvest account.  
-_Requirements: ![PHP](http://monosnap.com/image/su5YuzlAxUi5vUsrztzo0MfRd.png)_
+_Requirements: ![PHP](http://www.industryclients.com/img/51dc2d0be4b0e89eb244ac71.png)_
 
 ##### [Harvested](https://github.com/zmoazeni/harvested), by [Zach Moazeni](https://github.com/zmoazeni).  
 
@@ -50,31 +50,31 @@ _Requirements: ![Ruby](http://www.industryclients.com/img/51dc22aae4b0e89eb244a7
 
 ##### [HaPi](http://labs.mdbitz.com/harvest-api/), by MDBitz – Project laboratory.  
 PHP Wrapper Library for the Harvest API.  
-_Requirements: ![PHP](http://monosnap.com/image/su5YuzlAxUi5vUsrztzo0MfRd.png)_
+_Requirements: ![PHP](http://www.industryclients.com/img/51dc2d0be4b0e89eb244ac71.png)_
 
 ##### [Harvest](https://github.com/lann/Harvest), by [Lann](https://github.com/lann).  
 Python API for the Harvest API.  
-_Requirements: ![Python](http://monosnap.com/image/rtKzXOQ22FHpPvcaszac9gyZw.png)_
+_Requirements: ![Python](http://www.industryclients.com/img/51dc2da2e4b0e89eb244aca7.png)_
 
 ##### [Harvest Client](https://github.com/moffermann/harvest-client), by [Mauricio Offermann](https://github.com/moffermann).  
 Harvest Time Tracker Console Client to provide a core wrapper written in Java.  
-_Requirements: ![Java](http://monosnap.com/image/mS86wvymzZJDZSmIBMq3r9RBl.png)_
+_Requirements: ![Java](http://www.industryclients.com/img/51dc2597e4b0e89eb244a908.png)_
 
 ##### [Harvest](http://drupal.org/project/harvest), by [Rob Phillips](http://drupal.org/user/459772).  
 A Drupal module that allows you to create and display customized reports from your Harvest data.  
-_Requirements: ![Drupal](http://monosnap.com/image/FbVpcu5M3R6wvJEHWlVrx9y5s.png)_
+_Requirements: ![Drupal](http://www.industryclients.com/img/51dc2e35e4b0e89eb244ace3.png)_
 
 ##### [Reap](https://github.com/jakebasile/reap), by [Jake Basile](https://github.com/jakebasile).  
 A simple and clear command line interface and python library for Harvest.  
-_Requirements: ![Python](http://monosnap.com/image/rtKzXOQ22FHpPvcaszac9gyZw.png)_
+_Requirements: ![Python](http://www.industryclients.com/img/51dc2da2e4b0e89eb244aca7.png)_
 
 ##### [Check For Running Timer](http://www.thisux.com/2012/03/08/how-to-never-forget-to-enable-your-time-tracking-timer/), by [Matt Henderson](http://www.thisux.com/about/).  
 Script to check if you have a running timer.  
-_Requirements: ![Mac OS](http://monosnap.com/image/awTVhAF4ctgEPRpcXrQ40ObNX.png), ![Keyboard Maestro](http://monosnap.com/image/o1ssYXc9bYQ5n4uNs6cwv8MrT.png)_
+_Requirements: ![Mac OS](http://www.industryclients.com/img/51dc2ebfe4b0e89eb244ad10.png), ![Keyboard Maestro](http://www.industryclients.com/img/51dc2f24e4b0e89eb244ad31.png)_
 
 ##### [Copy Harvest Timesheet](http://workingconcept.com/blog/script-copy-harvest-timesheet), by [Matt Stein](http://workingconcept.com/).  
 A simple PHP script to duplicate the last timesheet via API. Run this from Alfred instead of logging in and clicking the “copy over all entries” link.  
-_Requirements: ![PHP](http://monosnap.com/image/su5YuzlAxUi5vUsrztzo0MfRd.png), ![Alfred](http://monosnap.com/image/KN3u96TASHwu6fbndmh2r8uOt.png)_  
+_Requirements: ![PHP](http://www.industryclients.com/img/51dc2d0be4b0e89eb244ac71.png), ![Alfred](http://www.industryclients.com/img/51dc2f8ae4b0e89eb244ad61.png)_  
 
 ##### [OmniAuth Harvest](https://github.com/corewebdesign/omniauth-harvest), by [Core Web Design](http://wearecore.co.uk/).
 Harvest OAuth2 Strategy for OmniAuth 1.0.  
@@ -86,7 +86,7 @@ _Requirements: ![Chrome](http://www.industryclients.com/img/51dc2703e4b0e89eb244
 
 ##### [Harvest Google Calendar](https://github.com/jonathanbp/HarvestGoogleCalendar), by [Jonathan Bunde-Pedersen](https://github.com/jonathanbp).  
 This is a tool for harvesting information from Google Calendar into the Harvest time tracking system.  
-_Requirements: ![Node.js](http://monosnap.com/image/qRqijQhqXG0495huYt3jDomWB.png), ![NPM](http://monosnap.com/image/HqAKMhlDMnZtEPhYEJ7ARLWko.png)_  
+_Requirements: ![Node.js](http://www.industryclients.com/img/51dc30e2e4b0e89eb244adfa.png) 
 
 ##### [Custom Reports, emailed to you](http://loudonco.com/blog/business-intelligence-quick-n-dirty-harvest-report-emails), by [Tim Loudon](http://twitter.com/tloud).  
 Grab select up-to-date project data (from both /people and /projects), summarize the information, and send out an email. Store our projects and users in local YAML files.  

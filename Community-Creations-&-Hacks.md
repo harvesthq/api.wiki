@@ -1,7 +1,7 @@
 People have built some very interesting things with the Harvest API.  
 
 Inspired? You can build your own [with our API](http://www.getharvest.com/api)!  
-Already built something? Let us know so that we can share it with the community!
+Already built something? Add it below, and let us know so that we can share it with the community!
 
 Creation | Creator | Description | Requirements
 --- | --- | --- | :---:

@@ -12,7 +12,7 @@ Creation | Creator | Description | Requirements
 [getwheat Harvest API Library](http://sourceforge.net/projects/getwheat/) | Christopher Smith | The getwheat Harvest Library is a Java library that makes interfacing with the Harvest Timetracking and Reporting APIs more enjoyable. | ![Java](/harvesthq/api/wiki/images/java.png) |
 [GitHub Time Tracking and Invoicing Integration](https://github.com/klokantech/github-time-tracking)| Klokan | Add time tracking to the GitHub Issue Tracker with Harvest Platform.  | ![Chrome](/harvesthq/api/wiki/images/chrome.png)|
 [HaPi](http://labs.mdbitz.com/harvest-api/) | MDBitz – Project laboratory | PHP Wrapper Library for the Harvest API. | ![PHP](/harvesthq/api/wiki/images/php.png)
-[Harvest](https://github.com/lann/Harvest) | [Lann](https://github.com/lann) | Python API for the Harvest API. | ![Python](/harvesthq/api/wiki/images/python.png)
+[Harvest](https://github.com/lann/Harvest) | [Lann Martin and Brian Glass](https://github.com/lann) | Python API for the Harvest API. | ![Python](/harvesthq/api/wiki/images/python.png)
 [Harvest](http://drupal.org/project/harvest) | [Rob Phillips](http://drupal.org/user/459772) | A Drupal module that allows you to create and display customized reports from your Harvest data. | ![Drupal](/harvesthq/api/wiki/images/drupal.png)
 [Harvest4Clients](https://github.com/jkenters/Harvest4Clients) | [Jeroen Kenters](https://github.com/jkenters) | A client area using your Harvest account. | ![PHP](/harvesthq/api/wiki/images/php.png)
 [Harvested](https://github.com/zmoazeni/harvested) | [Zach Moazeni](https://github.com/zmoazeni) | A Ruby Wrapper for the Harvest API. | ![Ruby](/harvesthq/api/wiki/images/ruby.png)

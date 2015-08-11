@@ -36,3 +36,4 @@ Creation | Creator | Description | Requirements
 [TimeTracker](https://github.com/lionheart/TimeTracker-Linux) | [Aurora](http://aurora.io/) | A PyGTK application for tracking time from your Linux desktop. |  |
 [Post Commit Hook](https://gist.github.com/jmhobbs/4747e794a47943f8e2ab) | [John Hobbs](https://github.com/jmhobbs) | A simple Python script to add your commit message to your most recent timer notes. | ![Python](/harvesthq/api/wiki/images/python.png)
 [Sow](https://github.com/mekhami/Sow) | [Lawrence Vanderpool](https://github.com/mekhami) | A command line tool for adding and editing your own entries into your time sheet. | ![Python](/harvesthq/api/wiki/images/python.png)
+[onetime-cli](https://github.com/mvalipour/onetime-cli) | [Mo Valipour](https://github.com/mvalipour/) | A command line interface to manage harvest and target-process (and integrate times) in one place. | ![Node.js](/harvesthq/api/wiki/images/node.png)

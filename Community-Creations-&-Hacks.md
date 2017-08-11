@@ -29,6 +29,7 @@ Creation | Creator | Description | Requirements
 [Harvest Time Tracking API Client](https://github.com/lionheart/python-harvest) | Lionheart Software | A Python wrapper for the Harvest time-tracking API.| ![Python](/harvesthq/api/wiki/images/python.png)
 [HarvestKit-Swift](https://github.com/MattCheetham/HarvestKit-Swift) | [Matt Cheetham](https://github.com/MattCheetham) | A Swift framework for iOS, tvOS and OSX.| ![Swift](/harvesthq/api/wiki/images/xcode.png)  
 [HCL](https://github.com/zenhob/hcl) | [Zack Hobson](https://github.com/zenhob) | Command-line tool for manipulating Harvest timesheets. | ![Ruby](/harvesthq/api/wiki/images/ruby.png)  
+[LaMetric-Harvest](http://apps.lametric.com/apps/harvest_billing_counter/4032) | [Trailblazing Technology](https://trailblazingtech.com) | LaMetric tool for displaying "daily total billed" | 
 [Node-Harvest](https://github.com/log0ymxm/node-harvest) | Paul English | Node.js Client API for the Harvest time tracking service. | ![Node.js](/harvesthq/api/wiki/images/node.png)  
 [Nominal Accounting integration](http://www.nominal.com.au/) | Nominal Accounting | Integration of Harvest with Nominal Accounting, a Micro business management software. | ![Windows](/harvesthq/api/wiki/images/windows.png)
 [OmniAuth Harvest](https://github.com/corewebdesign/omniauth-harvest) | [Core Web Design](http://wearecore.co.uk/). | Harvest OAuth2 Strategy for OmniAuth 1.0. | ![Ruby](/harvesthq/api/wiki/images/ruby.png)

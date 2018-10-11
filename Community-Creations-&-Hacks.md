@@ -42,3 +42,4 @@ Creation | Creator | Description | Requirements
 [Sow](https://github.com/mekhami/Sow) | [Lawrence Vanderpool](https://github.com/mekhami) | A command line tool for adding and editing your own entries into your time sheet. | ![Python](/harvesthq/api/wiki/images/python.png)
 [onetime-cli](https://github.com/mvalipour/onetime-cli) | [Mo Valipour](https://github.com/mvalipour/) | A command line interface to manage harvest and target-process (and integrate times) in one place. | ![Node.js](/harvesthq/api/wiki/images/node.png)
 [Produce for Harvest](http://wbsimms.com/produce-for-harvest/) | [Wm. Barrett Simms](http://wbsimms.com) | A Universal Windows Platform Harvest App | ![Windows 10](/harvesthq/api/wiki/images/windows.png)
+[harvest-v2](https://github.com/Yaaqoub/node-harvest-v2) | [Yaaqoub Semlali](https://github.com/Yaaqoub) | NPM Package - Full client API built with Node.js to interact easily with harvest API V2 | ![Node.js](/harvesthq/api/wiki/images/node.png)
